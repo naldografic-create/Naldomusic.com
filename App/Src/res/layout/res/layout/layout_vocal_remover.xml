@@ -1,0 +1,67 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center_horizontal">
+
+    <Button
+        android:id="@+id/btnSelectSong"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:backgroundTint="#FF7043"
+        android:text="Seleccionar Canción (.mp3)"
+        android:textColor="#FFFFFF"/>
+
+    <TextView
+        android:id="@+id/tvSongPath"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:text="Ninguna canción seleccionada"
+        android:textColor="#BBBBBB"/>
+
+    <Button
+        android:id="@+id/btnProcessVocal"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:layout_marginTop="24dp"
+        android:backgroundTint="#3F51B5"
+        android:text="Eliminar Voces (Extraer Pista)" />
+
+    <ProgressBar
+        android:id="@+id/progressProcess"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:visibility="gone"/>
+
+    <TextView
+        android:id="@+id/tvStatus"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:textColor="#FFFFFF"/>
+
+    <LinearLayout
+        android:id="@+id/layoutPlayback"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:visibility="gone"
+        android:layout_marginTop="24dp">
+
+        <Button
+            android:id="@+id/btnPlayInstrumental"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Reproducir Pista Instrumental" />
+
+        <Button
+            android:id="@+id/btnDownloadInstrumental"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:backgroundTint="#4CAF50"
+            android:text="Guardar MP3 en Descargas" />
+    </LinearLayout>
+</LinearLayout>
